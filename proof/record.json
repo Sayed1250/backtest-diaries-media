@@ -251,6 +251,61 @@
    "day": "2026-12-20",
    "fingerprint": "b6cffece05c3f963d8b339e79154cab18d47f622bfb43d0ef390323520b29bc0",
    "published": "2026-12-21T01:42Z"
+  },
+  {
+   "day": "2026-12-21",
+   "fingerprint": "b6a0775cafcab4b8492aecdcb423a6e923763286b28b0c9932496d69e0044a61",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-22",
+   "fingerprint": "51b51cab79f0c9fa1cab27a214937c6870283bf85d836a887ac94ac1aa524692",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-23",
+   "fingerprint": "7b6045d4398324016479a75e71df9134aba2fee7f04f5701da3702c0b2bf5be5",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-24",
+   "fingerprint": "003e35e1c78a39379f1f4b3cb0dd343ba49b7ea41a6ddf2a17becb309ecc731c",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-25",
+   "fingerprint": "6cf713aca04bc3e3e08911cc29006879917a0a1938430813d6f211fc70f1fb06",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-26",
+   "fingerprint": "72a92158071fd10b7e72c26c16472d795984bdfad715ea18e603f1ce51b72b1e",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-27",
+   "fingerprint": "df556effbab1924d8fbde118b4b0ae91a9b5a6b04ea0f3d898888d69d14dea39",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-28",
+   "fingerprint": "c8c6ffd08554641264533c58e841b4004d0127251d98091121fe5fa14a90c2c3",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-29",
+   "fingerprint": "922e8cd54ee876d498abb021e20719a22435e8f941f3d114cac5209ede043bf8",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-30",
+   "fingerprint": "dca0432f17a2b541c62b716334679b968c58dc34e7b461322bd5cc479655aeff",
+   "published": "2027-01-01T14:48Z"
+  },
+  {
+   "day": "2026-12-31",
+   "fingerprint": "cc31e6178a0207138fe98d40acf8f6cc13b24316bae6dc3d8d0d2a357255b08f",
+   "published": "2027-01-01T14:48Z"
   }
  ]
 }
